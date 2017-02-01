@@ -1,7 +1,7 @@
 # Welcome to the PhotoConsole Wiki!
 
-“Nach jedem Urlaub stauen sich sehr viele Fotos an.“
-“Mit PhotoConsole können Sie diese Fotos ganz leicht sortieren.“
+Nach jedem Urlaub stauen sich sehr viele Fotos an.
+Mit PhotoConsole können Sie diese Fotos ganz leicht sortieren.
 
 ## How to use PhotoConsole?
 
