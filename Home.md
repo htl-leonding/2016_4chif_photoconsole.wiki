@@ -1,2 +1,2 @@
-# Welcome to the Photoconsole wiki!
+# Welcome to the PhotoConsole wiki!
 
